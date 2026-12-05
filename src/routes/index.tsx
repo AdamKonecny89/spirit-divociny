@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import koncerty from "@/data/koncerty.json";
-import novinky from "@/data/novinky.json";
 import texty from "@/data/texty.json";
 import clenove from "@/data/clenove.json";
 import historie from "@/data/historie.json";
@@ -32,7 +31,7 @@ export const Route = createFileRoute("/")({
 });
 
 const nav = [
-  ["Novinky", "novinky"], ["Kapela", "kapela"], ["Hudba", "hudba"], ["Koncerty", "koncerty"], ["Texty", "texty"], ["Merch", "merch"], ["Kontakt", "kontakt"], ["Pro pořadatele", "poradatele"],
+  ["Kapela", "kapela"], ["Hudba", "hudba"], ["Koncerty", "koncerty"], ["Texty", "texty"], ["Merch", "merch"], ["Kontakt", "kontakt"], ["Pro pořadatele", "poradatele"],
 ];
 
 const spotifyAlbum = "https://open.spotify.com/album/4BGzsuFGCm2NjSCeLtaoUr?si=366bFKPYRM-Jlsy-GjHz6Q";
@@ -163,18 +162,6 @@ function Index() {
         </div>
       </div>
     </section>
-
-
-    <section id="novinky" className="border-b border-border bg-surface"><div className="section-shell !py-12 md:!py-16">
-      <SectionTitle>Novinky</SectionTitle>
-      <div className="border-t border-border">
-        {novinky.map((novinka, index) => <article key={`${novinka.datum}-${novinka.nadpis}`} className="grid gap-4 border-b border-border py-5 md:grid-cols-[10rem_1fr_auto] md:items-start md:gap-8 md:py-6">
-          <div className="flex items-center gap-3"><span className={`size-2 ${index % 3 === 0 ? "bg-primary" : index % 3 === 1 ? "bg-mascot-blue" : "bg-mascot-orange"}`} aria-hidden="true"/><time className="text-xs font-bold uppercase tracking-widest text-muted-foreground">{novinka.datum}</time></div>
-          <div><h3 className="font-display text-xl uppercase md:text-3xl">{novinka.nadpis}</h3><p className="mt-2 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">{novinka.text}</p></div>
-          {novinka.odkaz && <a href={novinka.odkaz} className="inline-flex items-center gap-2 text-[0.65rem] font-black uppercase tracking-[0.22em] text-mascot-orange hover:text-primary md:text-[0.7rem]">{novinka.odkazText}<ArrowDown className="size-4"/></a>}
-        </article>)}
-      </div>
-    </div></section>
 
 
     <section id="kapela" className="section-shell">
