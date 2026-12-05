@@ -1,21 +1,26 @@
 {
   "nadchazejici": [
     {
-      "datum": "16. 11. 2026",
-      "cas": "20:00",
-      "misto": "Modrá Vopice, Praha",
-      "sKym": "Flat Freaks, Paragraf 219, Foulborn",
-      "udalost": "https://www.facebook.com/events/1645267793603635"
-    },
-    {
       "datum": "15. 01. 2027",
       "cas": "19:00",
       "misto": "Modrý Trpaslík, Česká Třebová",
       "sKym": "Oversky Doe",
       "udalost": "https://bandzone.cz/spiritdivociny?at=gig"
+    },
+    {
+      "datum": "23. 04. 2027",
+      "cas": "18:00",
+      "misto": "Modrá Vopice, Praha",
+      "sKym": "?",
+      "udalost": ""
     }
   ],
   "probehle": [
+    {
+      "datum": "16. 11. 2026",
+      "misto": "Modrá Vopice, Praha",
+      "sKym": "Flat Freaks, Paragraf 219, Foulborn"
+    },
     {
       "datum": "23. 10. 2026",
       "misto": "Kino Klub, Černošice",
